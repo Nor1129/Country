@@ -1,0 +1,15 @@
+name: RaoCountry
+version: '${project.version}'
+main: raocountry.raocountry.RaoCountry
+api-version: '1.20'
+commands:
+  국가:
+    usage: /국가
+
+permissions:
+  countryplugin.use:
+    default: false
+  countryplugin.king:
+    default: false
+  countryplugin.admin:
+    default: false
